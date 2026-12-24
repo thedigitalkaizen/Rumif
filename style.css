@@ -179,6 +179,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .wlist p{font-size:20px;line-height:1.35}
 .wlist cite{display:block;margin-top:8px;font-style:italic;font-size:18px;color:#8a5f22}
 .wlist [data-rtl]{line-height:2.1;font-size:17px;font-style:normal;margin-top:0}
+.more[hidden]{display:none}
 .more{font-family:inherit;cursor:pointer;margin-top:18px}
 #wform{margin-top:26px;text-align:center}
 #wform label{display:block;margin-bottom:6px;font-size:19px;font-weight:600;color:var(--maroon);text-align:start}
