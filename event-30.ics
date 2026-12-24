@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rumif//Invitation//EN
+BEGIN:VEVENT
+UID:rumif-30@invitation
+DTSTAMP:20261224T000000Z
+DTSTART:20261230T133000Z
+DTEND:20261230T163000Z
+SUMMARY:Hanif & Rumesha: Engagement
+LOCATION:Jamnagar Halai Memom Jamat\, 59 Ismail Curtey Road\, Marine Lines East\, Bhuleshwar\, Mumbai 400003
+DESCRIPTION:7:00 PM ring ceremony\, 8:30 PM dinner
+END:VEVENT
+END:VCALENDAR
