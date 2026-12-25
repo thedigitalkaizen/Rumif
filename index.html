@@ -19,7 +19,7 @@
 <link rel="preload" as="image" href="media/door-left.webp">
 <link rel="preload" as="image" href="media/door-right.webp">
 <link rel="preload" as="font" type="font/woff2" href="fonts/great-vibes-latin-400-normal.woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body class="sealed">
 <div class="col" id="col">
@@ -29,10 +29,10 @@
     <div class="card">
       <div class="arch" aria-hidden="true">
         <svg viewBox="0 0 340 150"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="340" y2="0"><stop offset="0" stop-color="#c2924c"/><stop offset=".25" stop-color="#f0d8a2"/><stop offset=".5" stop-color="#b98a45"/><stop offset=".75" stop-color="#f0d8a2"/><stop offset="1" stop-color="#b98a45"/></linearGradient></defs>
-          <path d="M6 151V126A28 28 0 0 1 36 100A40 40 0 0 1 76 62A48 48 0 0 1 126 35Q156 29 170 9Q184 29 214 35A48 48 0 0 1 264 62A40 40 0 0 1 304 100A28 28 0 0 1 334 126V151" fill="#fffaf1" stroke="url(#g)" stroke-width="3"/>
-          <path d="M14 151V131A24 24 0 0 1 43 108A38 38 0 0 1 82 70A46 46 0 0 1 130 43Q158 38 170 22Q182 38 210 43A46 46 0 0 1 258 70A38 38 0 0 1 297 108A24 24 0 0 1 326 131V151" fill="none" stroke="url(#g)"/></svg>
-        <svg class="mid" viewBox="0 0 340 10" preserveAspectRatio="none"><path d="M6 0H334V10H6z" fill="#fffaf1"/><path d="M4.5 0h3v10h-3zM332.5 0h3v10h-3zM13.5 0h1v10h-1zM325.5 0h1v10h-1z" fill="#c2924c"/></svg>
-        <svg viewBox="0 0 340 18"><path d="M6-1V15H334V-1" fill="#fffaf1" stroke="#c2924c" stroke-width="3"/><path d="M14-1V7H326V-1" fill="none" stroke="#c2924c"/></svg>
+          <g id="aT"><path d="M6 151V126A28 28 0 0 1 36 100A40 40 0 0 1 76 62A48 48 0 0 1 126 35Q156 29 170 9Q184 29 214 35A48 48 0 0 1 264 62A40 40 0 0 1 304 100A28 28 0 0 1 334 126V151" style="fill:var(--card,#fffaf1)" stroke="url(#g)" stroke-width="3"/>
+          <path d="M14 151V131A24 24 0 0 1 43 108A38 38 0 0 1 82 70A46 46 0 0 1 130 43Q158 38 170 22Q182 38 210 43A46 46 0 0 1 258 70A38 38 0 0 1 297 108A24 24 0 0 1 326 131V151" fill="none" stroke="url(#g)"/></g></svg>
+        <svg class="mid" viewBox="0 0 340 10" preserveAspectRatio="none"><g id="aM"><path d="M6 0H334V10H6z" style="fill:var(--card,#fffaf1)"/><path d="M4.5 0h3v10h-3zM332.5 0h3v10h-3zM13.5 0h1v10h-1zM325.5 0h1v10h-1z" fill="#c2924c"/></g></svg>
+        <svg viewBox="0 0 340 18"><g id="aB"><path d="M6-1V15H334V-1" style="fill:var(--card,#fffaf1)" stroke="#c2924c" stroke-width="3"/><path d="M14-1V7H326V-1" fill="none" stroke="#c2924c"/></g></svg>
       </div>
       <img class="corner tl" src="media/corner.webp" alt="" width="620" height="620">
       <img class="corner br" src="media/corner.webp" alt="" width="620" height="620">
@@ -56,27 +56,63 @@
     </div>
   </section>
 
-  <!-- 3 · celebrations -->
-  <section class="s-days" id="days">
-    <h2 data-t="days">The Celebrations</h2>
-    <p class="sub" id="daysSub" data-t="sub">Two evenings, two families, one beginning</p>
-    <div class="vine" id="vine">
-      <article class="day" data-day="29">
-        <header class="rv"><time datetime="2026-12-29" data-t="d29">Tuesday, 29 December</time><small data-t="s29">With Sarguru’s family</small></header>
-        <div class="ev l rv"><i><svg viewBox="0 0 24 24"><circle cx="9" cy="14.5" r="5"/><circle cx="15" cy="14.5" r="5"/><path d="M7 7l2-2.6L11 7 9 9.4zM13 7l2-2.6L17 7l-2 2.4z"/></svg></i><p data-t="ring"><b>8:00 PM</b>Ring Ceremony</p></div>
-        <div class="ev r rv"><i><svg viewBox="0 0 24 24"><path d="M8 3v18M5.3 3v4.3a2.7 2.7 0 0 0 5.4 0V3M17 21V3c-2.4 1.6-3.6 5-3.6 9.5H17"/></svg></i><p data-t="dinner"><b>9:30 PM</b>Dinner</p></div>
-        <a class="cal" data-t="cal" data-cal="29" href="event-29.ics">Add to calendar</a>
-      </article>
-      <article class="day" data-day="30">
-        <header class="rv"><time datetime="2026-12-30" data-t="d30">Wednesday, 30 December</time><small data-t="s30">With Shaikh’s family</small></header>
-        <div class="ev l rv"><i><svg viewBox="0 0 24 24"><circle cx="9" cy="14.5" r="5"/><circle cx="15" cy="14.5" r="5"/><path d="M7 7l2-2.6L11 7 9 9.4zM13 7l2-2.6L17 7l-2 2.4z"/></svg></i><p data-t="ring"><b>8:00 PM</b>Ring Ceremony</p></div>
-        <div class="ev r rv"><i><svg viewBox="0 0 24 24"><path d="M8 3v18M5.3 3v4.3a2.7 2.7 0 0 0 5.4 0V3M17 21V3c-2.4 1.6-3.6 5-3.6 9.5H17"/></svg></i><p data-t="dinner"><b>9:30 PM</b>Dinner</p></div>
-        <a class="cal" data-t="cal" data-cal="30" href="event-30.ics">Add to calendar</a>
-      </article>
-    </div>
+  <!-- 3 · two little hearts -->
+  <section class="s-us" id="us">
+    <figure class="us rv">
+      <svg viewBox="0 0 340 452" role="img" aria-label="A little boy on one knee holding a little girl’s hand, both smiling at each other">
+        <defs><clipPath id="c"><path d="M14 438V131A24 24 0 0 1 43 108A38 38 0 0 1 82 70A46 46 0 0 1 130 43Q158 38 170 22Q182 38 210 43A46 46 0 0 1 258 70A38 38 0 0 1 297 108A24 24 0 0 1 326 131V438Z"/></clipPath></defs>
+        <path d="M6 446V126A28 28 0 0 1 36 100A40 40 0 0 1 76 62A48 48 0 0 1 126 35Q156 29 170 9Q184 29 214 35A48 48 0 0 1 264 62A40 40 0 0 1 304 100A28 28 0 0 1 334 126V446Z" fill="#5c0d1f" stroke="url(#g)" stroke-width="3"/>
+        <image href="media/us.webp" x="14" y="8" width="312" height="430" preserveAspectRatio="xMidYMax slice" clip-path="url(#c)"/>
+        <path d="M14 438V131A24 24 0 0 1 43 108A38 38 0 0 1 82 70A46 46 0 0 1 130 43Q158 38 170 22Q182 38 210 43A46 46 0 0 1 258 70A38 38 0 0 1 297 108A24 24 0 0 1 326 131V438Z" fill="none" stroke="url(#g)" stroke-width="1.5"/>
+      </svg>
+      <img class="fl a" src="media/corner.webp" alt="" width="620" height="620">
+      <img class="fl b" src="media/corner.webp" alt="" width="620" height="620">
+    </figure>
+    <p class="line rv" data-t="line">Two little hearts,<br>written for each other<br>long before they ever met.</p>
+    <svg class="thread" id="thread" viewBox="0 0 340 170" aria-hidden="true"><path pathLength="1" d="M170 0C170 22 146 18 146 44"/><path pathLength="1" d="M0 24C-7 12-34-2-34-23C-34-38-24-45-15-45C-7-45 0-39 0-31C0-39 7-45 15-45C24-45 34-38 34-23C34-2 7 12 0 24Z" transform="translate(148 87) rotate(-12)"/><path pathLength="1" d="M0 24C-7 12-34-2-34-23C-34-38-24-45-15-45C-7-45 0-39 0-31C0-39 7-45 15-45C24-45 34-38 34-23C34-2 7 12 0 24Z" transform="translate(192 87) rotate(12)"/><path pathLength="1" d="M187 111C184 134 170 140 170 170"/></svg>
   </section>
 
-  <!-- 4 · venue -->
+  <!-- 4 · celebrations -->
+  <section class="s-days" id="days">
+    <div class="lights" id="lights" aria-hidden="true"></div>
+    <h2 class="rv" data-t="days">The Celebrations</h2>
+    <p class="sub rv" id="daysSub" data-t="sub">Two evenings, two families,<br>one beginning</p>
+    <article class="eve rv" data-day="29">
+      <div class="arch" aria-hidden="true"><svg viewBox="0 0 340 150"><use href="#aT"/></svg><svg class="mid" viewBox="0 0 340 10" preserveAspectRatio="none"><use href="#aM"/></svg><svg viewBox="0 0 340 18"><use href="#aB"/></svg></div>
+      <img class="corner tl" src="media/corner.webp" alt="" width="620" height="620">
+      <img class="corner br" src="media/corner.webp" alt="" width="620" height="620">
+      <div class="eve-in">
+        <div class="slot nest" aria-hidden="true"></div>
+        <p class="fam" data-t="s29">With Sarguru’s family</p>
+        <time datetime="2026-12-29" data-t="e29"><span>Tuesday</span><b>29</b><span>December</span></time>
+        <p class="at" data-t="v29">Badri Baug</p>
+        <div class="evs">
+          <div class="ev"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14.5" r="5"/><circle cx="15" cy="14.5" r="5"/><path d="M7 7l2-2.6L11 7 9 9.4zM13 7l2-2.6L17 7l-2 2.4z"/></svg><p data-t="ring"><b>8:00 PM</b>Ring Ceremony</p></div>
+          <div class="ev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v18M5.3 3v4.3a2.7 2.7 0 0 0 5.4 0V3M17 21V3c-2.4 1.6-3.6 5-3.6 9.5H17"/></svg><p data-t="dinner"><b>9:30 PM</b>Dinner</p></div>
+        </div>
+        <a class="cal" data-t="cal" data-cal="29" href="event-29.ics">Add to calendar</a>
+      </div>
+    </article>
+    <p class="amp rv" data-day="30" aria-hidden="true">&amp;</p>
+    <article class="eve rv" data-day="30">
+      <div class="arch" aria-hidden="true"><svg viewBox="0 0 340 150"><use href="#aT"/></svg><svg class="mid" viewBox="0 0 340 10" preserveAspectRatio="none"><use href="#aM"/></svg><svg viewBox="0 0 340 18"><use href="#aB"/></svg></div>
+      <img class="corner tl" src="media/corner.webp" alt="" width="620" height="620">
+      <img class="corner br" src="media/corner.webp" alt="" width="620" height="620">
+      <div class="eve-in">
+        <div class="slot nest" aria-hidden="true"></div>
+        <p class="fam" data-t="s30">With Shaikh’s family</p>
+        <time datetime="2026-12-30" data-t="e30"><span>Wednesday</span><b>30</b><span>December</span></time>
+        <p class="at" data-t="v30">Jamnagar Halai Memom Jamat</p>
+        <div class="evs">
+          <div class="ev"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14.5" r="5"/><circle cx="15" cy="14.5" r="5"/><path d="M7 7l2-2.6L11 7 9 9.4zM13 7l2-2.6L17 7l-2 2.4z"/></svg><p data-t="ring"><b>8:00 PM</b>Ring Ceremony</p></div>
+          <div class="ev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v18M5.3 3v4.3a2.7 2.7 0 0 0 5.4 0V3M17 21V3c-2.4 1.6-3.6 5-3.6 9.5H17"/></svg><p data-t="dinner"><b>9:30 PM</b>Dinner</p></div>
+        </div>
+        <a class="cal" data-t="cal" data-cal="30" href="event-30.ics">Add to calendar</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- 5 · venue -->
   <section class="s-venue" id="venue">
     <div class="vcard rv" data-day="29">
       <img class="garland" src="media/garland.webp" alt="" width="1000" height="330" loading="lazy">
@@ -127,7 +163,7 @@
     </div>
   </section>
 
-  <!-- 5 · the verse -->
+  <!-- 6 · the verse -->
   <section class="s-ayah">
     <div class="rv">
       <p class="ar" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</p>
@@ -155,19 +191,10 @@
     </form>
   </section>
 
-  <!-- 6 · closing -->
+  <!-- 7 · closing -->
   <section class="s-end" id="end">
-    <figure class="us rv">
-      <svg viewBox="0 0 340 452" role="img" aria-label="A little boy on one knee holding a little girl’s hand, both smiling at each other">
-        <defs><clipPath id="c"><path d="M14 438V131A24 24 0 0 1 43 108A38 38 0 0 1 82 70A46 46 0 0 1 130 43Q158 38 170 22Q182 38 210 43A46 46 0 0 1 258 70A38 38 0 0 1 297 108A24 24 0 0 1 326 131V438Z"/></clipPath></defs>
-        <path d="M6 446V126A28 28 0 0 1 36 100A40 40 0 0 1 76 62A48 48 0 0 1 126 35Q156 29 170 9Q184 29 214 35A48 48 0 0 1 264 62A40 40 0 0 1 304 100A28 28 0 0 1 334 126V446Z" fill="#5c0d1f" stroke="url(#g)" stroke-width="3"/>
-        <image href="media/us.webp" x="14" y="8" width="312" height="430" preserveAspectRatio="xMidYMax slice" clip-path="url(#c)"/>
-        <path d="M14 438V131A24 24 0 0 1 43 108A38 38 0 0 1 82 70A46 46 0 0 1 130 43Q158 38 170 22Q182 38 210 43A46 46 0 0 1 258 70A38 38 0 0 1 297 108A24 24 0 0 1 326 131V438Z" fill="none" stroke="url(#g)" stroke-width="1.5"/>
-      </svg>
-      <img class="fl a" src="media/corner.webp" alt="" width="620" height="620" loading="lazy">
-      <img class="fl b" src="media/corner.webp" alt="" width="620" height="620" loading="lazy">
-    </figure>
-    <p class="line rv" data-t="line">Two little hearts, written for each other<br>long before they ever met.</p>
+    <img class="corner tl" src="media/corner.webp" alt="" width="620" height="620" loading="lazy">
+    <img class="corner br" src="media/corner.webp" alt="" width="620" height="620" loading="lazy">
     <div class="slot" id="slotEnd" aria-hidden="true"></div>
     <p class="script rv">Hanif <span>&amp;</span> Rumesha</p>
     <p class="bye rv" data-t="bye">Your presence and your duas will make our day complete.</p>
@@ -190,6 +217,6 @@
   </div>
 </div>
 <noscript><style>.env,.hint{display:none!important}body.sealed{overflow:auto!important;height:auto!important}.rv,.names,.when{opacity:1!important;transform:none!important}.s-rings{height:auto!important}</style></noscript>
-<script src="app.js?v=8" defer></script>
+<script src="app.js?v=9" defer></script>
 </body>
 </html>
